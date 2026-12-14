@@ -1,19 +1,12 @@
-import java.util.Scanner;
-public class Duplicate{
-public static void main(String[] args){
-Scanner sc=new Scanner(System.in);
-int[] arr=new int[5];
-for(int i=0;i<arr.length;i++){
-arr[i]=sc.nextInt();
-}
-System.out.println("Duplicates:");
-for(int i=0;i<arr.length;i++){
-for(int j=i+1;j<arr.length;j++){
-if(arr[i]==arr[j]){
-System.out.println(arr[i]);
-break;
-}
-}
-}
-}
+class Duplicate{
+    public static void main(String[] args) {
+        int[] arr={1,1,1,2,2,2,3,4,1};
+        for(int i=0;i<arr.length-1;i++){
+            if(arr[i]==arr[i+1]){
+                System.out.println(arr[i]);
+            }
+
+    }
+    }
+    
 }
